@@ -25,7 +25,7 @@ OCR 기반 텍스트 추출, PDF 문서 구조 자동 분석, 주석–Figure �
 :children_crossing:[사용 가이드](https://github.com/CommitBang/Snapfig-Backend/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)  
 :bricks:[프로젝트 구조](#프로젝트-구조)  
 :hammer:[개발 가이드](#개발-가이드)  
-:bookmark:[API 레퍼런스](#API-레퍼런스)
+:bookmark:[API 레퍼런스](https://github.com/CommitBang/Snapfig-Backend/wiki/API-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4)
 
 
 
